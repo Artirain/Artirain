@@ -1,0 +1,24 @@
+<img src="docs/hero.svg" width="100%" alt="Artur, AI Engineer and LLM Developer. Esdeath from Akame ga Kill! stands among ice crystals in falling snow">
+
+I'm an AI engineer in Bishkek. I find manual work inside a business and hand it to LLM systems: support assistants, agents, structured data out of messy text. Python, from the first idea to production.
+
+Я AI-инженер из Бишкека. Нахожу в бизнесе ручную работу и отдаю её LLM-системам: ассистенты поддержки, агенты, структура из сырого текста. Python, от идеи до прода.
+
+**[Portfolio](https://artirain.github.io/)** · **[Telegram](https://t.me/artiraiin)** · **[Try the RAG demo](https://huggingface.co/spaces/Artirain/rag-portfolio)**
+
+### Projects
+
+| | What it does | What came out of it |
+| --- | --- | --- |
+| **[artirain-rag](https://github.com/Artirain/artirain-rag)** | Answers questions over a set of documents and cites its sources. Hybrid search, a reranker and a self-check | Recall@6 went from 28% to 68% on 154 pages of FastAPI docs |
+| **[finetune-vs-prompt](https://github.com/Artirain/finetune-vs-prompt)** | Measures when tuning a small model beats prompting a big one, on financial sentiment | A tuned 0.5B model reached 89.7% accuracy. An untuned 7B got 78.0% and answered 30 times slower |
+| **[job-hunter](https://github.com/Artirain/job-hunter)** | Finds vacancies on hh.ru, keeps the ones that fit, writes a cover letter and applies | Every application arrives as a card in Telegram |
+| **[nodemaven-mcp](https://github.com/Artirain/nodemaven-mcp)** | Lets an AI agent open a page the way a visitor from another country sees it | Works in Claude Code, Claude Desktop, Cursor and other MCP clients |
+
+For fun: [a Discord status for Yandex Music](https://github.com/Artirain/yandex-music-rpc) and [a pixel cat that lives on your desktop](https://github.com/Artirain/pixel-pet).
+
+### Stack
+
+<img src="docs/stack.svg" width="100%" alt="Most confident: Python, FastAPI, Claude API, OpenAI API. Good: PostgreSQL, Qdrant, Docker, GitLab CI. Basic: PyTorch, k3s">
+
+<sub>The taller the crystal, the more confident I am with the tool.</sub>
