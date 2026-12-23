@@ -1,8 +1,8 @@
 <img src="docs/hero.svg" width="100%" alt="Artur, AI Engineer and LLM Developer. Esdeath from Akame ga Kill! stands among ice crystals in falling snow">
 
-I'm an AI engineer in Bishkek. I find manual work inside a business and hand it to LLM systems: support assistants, agents, structured data out of messy text. Python, from the first idea to production.
+I'm an AI engineer in Bishkek. I work on AI end to end: gateways that route requests across models, agents, MCP servers, support bots, image, video and voice generation. Python and Node.js, from the first idea to production.
 
-Я AI-инженер из Бишкека. Нахожу в бизнесе ручную работу и отдаю её LLM-системам: ассистенты поддержки, агенты, структура из сырого текста. Python, от идеи до прода.
+Я AI-инженер из Бишкека. Делаю всё, что связано с ИИ: шлюзы, которые распределяют запросы между моделями, агенты, MCP-серверы, боты поддержки, генерация картинок, видео и голоса. Python и Node.js, от идеи до прода.
 
 **[Portfolio](https://artirain.github.io/)** · **[Telegram](https://t.me/artiraiin)** · **[Try the RAG demo](https://huggingface.co/spaces/Artirain/rag-portfolio)**
 
@@ -19,6 +19,6 @@ For fun: [a Discord status for Yandex Music](https://github.com/Artirain/yandex-
 
 ### Stack
 
-<img src="docs/stack.svg" width="100%" alt="Most confident: Python, FastAPI, Claude API, OpenAI API. Good: PostgreSQL, Qdrant, Docker, GitLab CI. Basic: PyTorch, k3s">
+<img src="docs/stack.svg" width="100%" alt="Every day: Python, Node.js, Claude, OpenAI. Often: Go, Playwright, Next.js, MCP. Sometimes: Docker, Linux">
 
-<sub>The taller the crystal, the more confident I am with the tool.</sub>
+<sub>The taller the crystal, the more often I use it now.</sub>
