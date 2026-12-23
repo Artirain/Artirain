@@ -1,8 +1,6 @@
-<img src="docs/hero.svg" width="100%" alt="Artur, AI Engineer and LLM Developer. Esdeath from Akame ga Kill! in falling snow">
+<img src="docs/hero.svg" width="100%" alt="Artur, Fullstack AI Engineer. Esdeath from Akame ga Kill! in falling snow">
 
-I'm an AI engineer in Bishkek. I work on AI end to end: gateways that route requests across models, agents, MCP servers, support bots, image, video and voice generation. Python and Node.js, from the first idea to production.
-
-Я AI-инженер из Бишкека. Делаю всё, что связано с ИИ: шлюзы, которые распределяют запросы между моделями, агенты, MCP-серверы, боты поддержки, генерация картинок, видео и голоса. Python и Node.js, от идеи до прода.
+I'm a fullstack AI engineer. I build AI products end to end, from the web interface and the backend to gateways that route requests across models, agents, MCP servers, support bots, image, video and voice generation. Python, Node.js and Next.js, from the first idea to production.
 
 **[Portfolio](https://artirain.github.io/)** · **[Telegram](https://t.me/artiraiin)**
 
